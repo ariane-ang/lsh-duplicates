@@ -1,0 +1,1 @@
+{"run": "msm_all", "seed": 9, "version": "tmwm_no_idf", "kind": "ORACLE (chosen on test)", "settings": [{"b": null, "r": null, "fraction": 1.0, "params": {"gamma": 0.7, "mu": 0.8, "alpha": 0.7, "epsilon": 0.15, "train_F1": 0.4090909090909091}, "F1": 0.4090909090909091}], "seconds": 11.4}

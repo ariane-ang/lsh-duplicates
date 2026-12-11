@@ -1,0 +1,1 @@
+{"run": "msm_all", "seed": 4, "cleaning": "ours", "kind": "ORACLE (chosen on test)", "settings": [{"b": null, "r": null, "fraction": 1.0, "params": {"gamma": 1.0, "mu": 0.7, "alpha": 0.9, "epsilon": 0.55, "train_F1": 0.4583333333333333}, "F1": 0.4583333333333333}], "seconds": 56.9}

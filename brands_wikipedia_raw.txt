@@ -1,0 +1,185 @@
+# Source: Wikipedia, "List of television manufacturers"
+# URL: https://en.wikipedia.org/wiki/List_of_television_manufacturers
+# Retrieved via Claude's web tool on 2026-12-06 (the tool served a stored copy dated 2026-09-04 03:28 UTC).
+# Company names exactly as in the first column of the main table, in table order.
+Acer Inc.
+Admiral
+AGA AB
+Aiwa
+Akai
+Alba
+Amstrad
+Andrea smith Electronics
+Apex Digital
+Apple Inc.
+Arcam
+Arise India
+Audiovox
+Avegon
+AWA
+Baird
+Bang & Olufsen
+Beko
+BenQ
+Binatone
+Blaupunkt
+BPL Group
+Brionvega
+Bush
+Canadian General Electric
+Cello Electronics
+Changhong
+ChiMei
+Compal Electronics
+Conar Instruments
+Conrac
+Continental Edison
+Cossor
+Craig
+Crosley, division of AVCO
+Curtis Mathes Corporation
+Daewoo
+Dell
+Delmonico International Corporation
+DuMont Laboratories
+Durabrand
+Durastar
+Dynatron
+English Electric
+English Electric Valve Company
+EKCO
+Electrohome
+Element Electronics
+Emerson Radio & Phonograph
+EMI
+Farnsworth
+Ferguson Electronics
+Ferranti
+Finlux (Vestel)
+Fisher Electronics
+Fujitsu
+Funai
+Geloso
+General Electric
+General Electric Company
+Goodmans Industries
+Google
+Gradiente
+Graetz
+Grundig
+Haier
+Hallicrafters
+Hannspree
+Heath Company/Heathkit
+Hinari Domestic Appliances
+Hisense
+Hitachi
+Hoffman Television (Cortron Ind)
+Itel
+ITT Corporation
+Jensen Loudspeakers
+JVC
+KEC
+Kenmore
+Kent Television
+Kolin
+Kloss Video
+Kogan
+Kolster-Brandes
+Konka
+Lanix
+Le.com
+LG Electronics
+Lloyd's Electronics
+Loewe
+Luxor
+Magnavox
+Marantz
+Marconiphone
+Matsui
+Memorex
+Micromax
+Metz
+Mitsubishi
+Mivar
+Motorola
+Muntz (Howard Radio)
+Murphy Radio
+NEC
+Nokia
+Nordmende
+Onida
+Orion (Hungary)
+Orion (Japan)
+Packard Bell, Teledyne Packard Bell
+Panasonic (National)
+Pensonic
+Philco (Philco-Ford)
+Philips
+Pioneer
+Planar Systems
+Polaroid
+Polytron
+ProLine
+ProScan
+Pye
+Pyle USA
+Quasar
+RadioShack
+Radiowealth
+Rauland-Borg
+RCA
+Realistic
+Rediffusion
+SABA
+Salora
+Salora International
+Samsung
+Sansui
+Sanyo
+Schneider Electric
+Seiki Digital
+Sèleco
+Setchell Carlson
+Setron
+Sharp
+Siemens
+Singer
+Skyworth
+Sony
+Soyo
+Stromberg-Carlson
+Supersonic
+Sylvania
+Symphonic
+Tandy
+Tanin
+Tatung Company
+TCL Corporation
+Technics
+TECO
+Teleavia
+Telefunken
+Teletronics
+Thomson SA
+Thorn Electrical Industries
+Thorn EMI
+Toshiba
+TPV Technology
+TP Vision
+Ultra
+Union
+United States Television Manufacturing Corp.
+Vestel
+Videocon
+Videoton
+Vizio
+Vu Televisions
+Walton
+Westinghouse Electric Corporation
+Westinghouse Electronics
+White-Westinghouse
+Xiaomi
+Zanussi
+Zenith Radio
+Zonda

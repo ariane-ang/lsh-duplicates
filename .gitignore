@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+TVs-all-merged.json
+*.zip
